@@ -1,0 +1,11 @@
+package com.project.www.repo;
+
+import org.springframework.stereotype.Repository;
+
+import com.project.www.entity.User;
+
+@Repository
+public interface UserRepository 
+{
+	public User findByUsername(String username);
+}
